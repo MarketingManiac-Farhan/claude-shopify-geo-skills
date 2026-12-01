@@ -1,0 +1,47 @@
+FAIL article: TikTok embed: it is a blockquote plus a script, so a crawler sees an empty quote. Screenshot it, write the claim as text and link out
+FAIL article: 'watch the video to find out': put the answer in text
+FAIL article: structured data says 'Is it safe to use soap on cast iron?' but the visible page does not. Nothing may live only in JSON-LD
+FAIL article: structured data says 'Yes, a little dish soap is safe on seasoned cast iron.' but the visible page does not. Nothing may live only in JSON-LD
+FAIL article: 0 interactive components (need 2): accordion, decision tree, tabs, quiz, comparison table or steps, placed where the reader has to choose
+FAIL line 2: body opens with <nav>, not a prose paragraph. With no SEO description or summary set, many themes build the meta description from the start of the body, and AI answers lift the first sentence. Open with the direct answer in a <p>.
+FAIL line 2: in-page link #care points to no element
+FAIL line 3: em dash in text; use a comma, colon, full stop or brackets
+FAIL line 5: banned phrase (filler): 'delve'
+FAIL line 5: banned phrase (openers): "In today's"
+FAIL line 6: Liquid '{{ shop.name }}' in the body. Shopify does not render Liquid in article bodies, so readers see the code
+FAIL line 8: banned phrase (vague_attribution): 'Studies show'
+FAIL line 8: back-reference 'As mentioned above': each section must make sense if an AI quotes it alone; name the thing again instead
+FAIL line 9: iframe has no title attribute (screen readers announce it)
+FAIL line 9: video has no visible text summary after it. Crawlers cannot watch video; add 3 to 5 standalone bullet points naming the expert
+FAIL line 11: image without alt text: https://ironbark-skillet.example/images/skillet.jpg
+FAIL line 16: banned phrase (conclusions): 'In conclusion'
+WARN article: 0 of 2 section H2s are questions; phrase most H2s the way a person asks them
+WARN article: 0 links to other articles on this blog (aim for 2)
+WARN article: 0 collection links (aim for 1)
+WARN article: no links to outside sources. Cite the maker, the standards body or the study you rely on
+WARN article: FAQPage markup: Google shows no rich result for it (HowTo since 2023, FAQ since 7 May 2026). Keep it only if you want it for other parsers
+WARN article: CSS draws a 4px stripe on one side (border-left); a coloured stripe on one edge of a card is the most common template look. Use a full border or a tint
+WARN article: no visible author line ('Written by ...'): say who wrote it and what they actually do
+WARN article: no visible date (for example 'Last reviewed December 2026')
+WARN article: no Quick answers section: 4 to 6 short question-and-answer pairs near the end
+WARN line 3: exclamation mark; state the fact plainly
+WARN line 4: H2 'Introduction' labels the section instead of asking or answering something
+WARN line 6: exclamation mark; state the fact plainly
+WARN line 6: check phrase (promotional): 'best-ever'
+WARN line 6: check phrase (urgency): 'limited time'
+WARN line 6: hard price '$89.99' in static HTML goes stale when the price changes; write 'From $89.99' or leave it to the product page
+WARN line 8: opening passage under 'Soap' is 12 words; 40 to 120 words quotes cleanly on its own
+WARN line 9: use youtube-nocookie.com/embed/ for YouTube embeds
+WARN line 9: modestbranding is deprecated by YouTube and does nothing; remove it
+WARN line 9: autoplay on an article video; let the reader choose
+WARN line 9: iframe without loading="lazy"
+WARN line 11: image without width and height (causes layout shift)
+WARN line 11: image without loading="lazy"
+WARN line 14: link text 'Click here' says nothing about the page; describe it
+WARN line 16: check phrase (promotional): 'game-changer'
+INFO links: 1 product, 0 article, 0 collection, 0 outside
+INFO interactive components: 0
+INFO body size: 1.3 KB
+INFO meta description many themes fall back to (no SEO description or summary set): "Soap | Care tips TL;DR Soap is fine — mostly! Introduction In today's busy kitchens, cast iron is back in a big way. Let's delve into the age-old question that "
+
+17 FAIL, 24 WARN. Fix the FAILs and run again.

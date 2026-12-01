@@ -1,0 +1,18 @@
+{
+  "url": "https://ironbark-skillet.example/blogs/field-notes/can-you-use-soap-on-cast-iron",
+  "headline": "Can You Use Soap on Cast Iron? Yes, and Here Is What Actually Ruins It",
+  "description": "Yes. A few drops of dish soap will not strip seasoning on cast iron. Soaking and drip-drying cause the rust.",
+  "image": "https://ironbark-skillet.example/images/soap-on-cast-iron.jpg",
+  "date_published": "2026-12-02",
+  "date_modified": "2026-12-02",
+  "author": {"name": "Maya Okafor", "job_title": "Product testing lead"},
+  "publisher": {"name": "Ironbark Skillet Co.", "url": "https://ironbark-skillet.example", "logo": "https://ironbark-skillet.example/images/logo.png"},
+  "breadcrumbs": [
+    {"name": "Home", "url": "https://ironbark-skillet.example/"},
+    {"name": "Field Notes", "url": "https://ironbark-skillet.example/blogs/field-notes"},
+    {"name": "Can you use soap on cast iron?", "url": "https://ironbark-skillet.example/blogs/field-notes/can-you-use-soap-on-cast-iron"}
+  ],
+  "faq": [
+    {"q": "Does dish soap remove cast iron seasoning?", "a": "No. Lodge says modern dish soap is not strong enough to remove seasoning."}
+  ]
+}

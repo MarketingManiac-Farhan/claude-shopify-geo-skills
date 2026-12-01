@@ -1,0 +1,17 @@
+{
+  "store_name": "Ironbark Skillet Co. (fictional)",
+  "store_domains": ["ironbark-skillet.example"],
+  "blog_handle": "field-notes",
+  "blog_id": "gid://shopify/Blog/90000000001",
+  "author": "Maya Okafor",
+  "market": "United States, US spelling, US dollars",
+  "voice": "plain, practical, cook-to-cook",
+  "standing_promise": "Free returns within 30 days",
+  "banned_phrases": ["lifetime guarantee", "non-stick forever"],
+  "min_components": 2,
+  "max_components": 4,
+  "require_video": false,
+  "min_product_links": 1,
+  "min_article_links": 2,
+  "min_collection_links": 1
+}

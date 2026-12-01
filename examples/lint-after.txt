@@ -1,0 +1,7 @@
+WARN article: no video. If an independent expert has a good video on this question, embed it with a visible text summary
+INFO links: 2 product, 2 article, 1 collection, 4 outside
+INFO interactive components: 4 (compare, tree, steps, accordion)
+INFO body size: 14.0 KB
+INFO meta description many themes fall back to (no SEO description or summary set): "Yes, you can use soap on cast iron: a few drops of ordinary dish soap and warm water will not strip a seasoned pan. Lodge's care guide says today's dish soap is"
+
+PASS with 1 WARN to check by eye.

@@ -1,0 +1,6 @@
+OK   meta description matches description_tag
+OK   <title> carries the title_tag
+OK   opening sentence is on the page
+OK   canonical: https://ironbark-skillet.example/blogs/field-notes/can-you-use-soap-on-cast-iron
+
+Live page matches the payload.

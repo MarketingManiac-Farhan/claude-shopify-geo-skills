@@ -1,0 +1,49 @@
+{
+  "theme": {"accent": "#7a3e1d", "soft": "#f7f3ef", "line": "#e2d9d0"},
+  "blocks": [
+    {"type": "html", "html": "<p>Yes, you can use soap on cast iron: a few drops of ordinary dish soap and warm water will not strip a seasoned pan. <a href=\"https://lodgecastiron.com/discover/cleaning-and-care/cast-iron/how-clean-cast-iron\">Lodge's care guide</a> says today's dish soap is no longer strong enough to remove seasoning, and that soap helps prevent build-up.</p>\n<p>What does damage the surface is water left on the pan. Soaking, a dishwasher cycle or a pan left to drip dry will rust bare iron faster than any soap will touch the seasoning. We sell skillets and care kits, and the honest answer is that you need neither a special soap nor a special brush to keep one clean.</p>"},
+    {"type": "jump", "title": "Jump to your situation", "links": [
+      {"href": "#why-people-say-never", "label": "Why people say never use soap"},
+      {"href": "#what-ruins-it", "label": "What actually ruins a pan"},
+      {"href": "#how-to-wash", "label": "How to wash it"},
+      {"href": "#stuck-on-food", "label": "Food is stuck on"}
+    ]},
+    {"type": "html", "html": "<h2 id=\"why-people-say-never\">Why do people say never to use soap on cast iron?</h2>\n<p>The no-soap rule comes from older, harsher soaps. Lodge, which has made cast iron in Tennessee since 1896, now lists \"you can't use soap\" among its <a href=\"https://lodgecastiron.com/cast-iron-myths\">cast iron myths</a> and says soap isn't necessary but mild dish soap is fine. Seasoning is oil baked onto the iron until it hardens into a thin coat. A short wash with dish soap does not lift that coat; long soaking and scouring do.</p>"},
+    {"type": "compare", "caption": "What a quick wash does to a seasoned pan", "columns": ["Cleaning step", "Effect on seasoning", "Rust risk"], "rows": [
+      ["A few drops of dish soap, warm water, quick scrub", "Does not remove it (Lodge)", "Low if you dry it at once"],
+      ["Soaking in the sink", "Can soften old build-up", "High"],
+      ["Dishwasher cycle", "Strips it over time", "High"],
+      ["Steel wool", "Removes it where you scrub", "Low if dried and oiled; Lodge keeps it for rust removal"]
+    ], "note": "Source: Lodge's care guide and cast iron myths pages. Lodge advises keeping cast iron out of the dishwasher because it removes the seasoning and can cause rust."},
+    {"type": "html", "html": "<h2 id=\"what-ruins-it\">What actually ruins a cast iron pan?</h2>\n<p>Standing water ruins a cast iron pan, not soap. Lodge's care guide calls soaking cast iron \"a recipe for rust\", and the same goes for a pan left wet in a drying rack. Bare iron that stays damp rusts quickly. Rust on a sound pan is a cleaning job, not the end of it: scrub the rust off, dry the pan, oil it and heat it.</p>"},
+    {"type": "tree", "id": "pan-check", "title": "Is your pan in trouble? Pick what you see", "question": "What does the cooking surface look like right now?", "branches": [
+      {"label": "Black and smooth", "answer": "The seasoning is fine. Wash with a little soap, dry at once and wipe on a light layer of oil."},
+      {"label": "Sticky or tacky", "answer": "Too much oil was left on before heating. Scrub with hot water and a little soap, dry, then heat the pan until the tackiness bakes off."},
+      {"label": "Orange spots", "answer": "Surface rust. Scrub it off with steel wool, rinse, dry completely, oil lightly and heat. Lodge says steel wool is fine for removing rust."},
+      {"label": "Flaking black bits", "answer": "Old carbonised food or loose seasoning is lifting. Scrub the loose layer off and re-season; cooking with fat over the next few weeks rebuilds it."}
+    ]},
+    {"type": "html", "html": "<h2 id=\"how-to-wash\">How do you wash cast iron with soap?</h2>\n<p>Wash cast iron by hand in warm, soapy water with a brush or sponge, then dry it straight away. The drying is the step that protects the pan. Lodge's routine is three words, wash, dry, oil: dry the pan promptly and thoroughly with a lint-free cloth or paper towel, then wipe a light layer of oil over the inside until it looks dry rather than glossy. <a href=\"https://www.americastestkitchen.com/articles/5037-is-it-ok-to-use-soap-on-cast-iron\">America's Test Kitchen</a> reached the same verdict: soap will not ruin the pan.</p>"},
+    {"type": "steps", "items": [
+      {"title": "Wash by hand", "text": "Warm water, a few drops of dish soap and a brush. No soaking."},
+      {"title": "Scrape what sticks", "text": "A plastic pan scraper or a chainmail scrubber lifts stuck food without gouging."},
+      {"title": "Dry at once", "text": "A lint-free cloth or paper towel, until no water is left on the iron."},
+      {"title": "Oil lightly", "text": "A light layer of cooking oil, wiped until the surface looks dry, not wet."}
+    ]},
+    {"type": "html", "html": "<p>If you want a scrubber that will not catch on the surface, our chainmail scrubber is the one we use on our own pans. A brush you already own will do the same job with a little more effort.</p>"},
+    {"type": "product", "name": "Ironbark Chainmail Scrubber", "url": "/products/chainmail-scrubber", "image": "https://ironbark-skillet.example/images/chainmail-scrubber.jpg", "alt": "Stainless chainmail scrubber resting in a 10-inch cast iron skillet", "text": "Stainless rings that lift stuck-on food without scratching the seasoning. It will not fix a rusted pan on its own; that still needs steel wool and re-oiling.", "variant_id": "gid://shopify/ProductVariant/41110000000001", "price_note": "From $18"},
+    {"type": "html", "html": "<h2 id=\"stuck-on-food\">How do you get stuck-on food off cast iron?</h2>\n<p>Stuck-on food comes off cast iron with a few minutes of simmering water, not an overnight soak. <a href=\"https://lodgecastiron.com/discover/cleaning-and-care/get-know-your-lodge-cookware\">Lodge's beginner's guide</a> says to simmer water in the pan for 3 to 5 minutes, then use a pan scraper to release the food once the pan has cooled. Dry the pan and oil it afterwards, the same as any wash. Our guide to <a href=\"/blogs/field-notes/how-to-season-cast-iron\">seasoning cast iron at home</a> covers what to do if the surface underneath looks patchy.</p>"},
+    {"type": "accordion", "title": "Common worries, answered", "items": [
+      {"q": "Will lemon or tomato strip the seasoning?", "a": "Long simmers of acidic food can wear a thin seasoning. Short cooking is fine on a well-seasoned pan; move long tomato sauces to enamel or stainless steel."},
+      {"q": "Can I use a degreaser or oven cleaner?", "a": "No. Use ordinary dish soap. Strong degreasers and oven cleaners are made to remove baked-on oil, which is exactly what seasoning is."},
+      {"q": "My pan smells of fish. Is soap the fix?", "a": "Yes. A little soap and a hot rinse removes the oil that carries the smell. Dry and oil the pan as usual."}
+    ]},
+    {"type": "answers", "items": [
+      {"q": "Does dish soap remove cast iron seasoning?", "a": "No. Lodge says modern dish soap is not strong enough to remove seasoning. A quick wash with a few drops of soap is safe on a seasoned pan, provided you dry the pan straight away and wipe on a thin coat of oil afterwards."},
+      {"q": "Can you put cast iron in the dishwasher?", "a": "No. Lodge advises keeping cast iron out of the dishwasher, because a dishwasher removes the seasoning and can leave the pan rusty. Wash it by hand in warm, soapy water, dry it at once and wipe on a light layer of oil."},
+      {"q": "Is it bad to leave cast iron to soak overnight?", "a": "Yes. Lodge calls soaking cast iron a recipe for rust. For stuck food, simmer a little water in the pan for 3 to 5 minutes, let it cool, scrape, then dry and oil the pan."},
+      {"q": "What do you do if cast iron rusts?", "a_html": "Scrub the rust off with steel wool, which Lodge says is fine for rust removal, then rinse, dry the pan completely, wipe on a light layer of oil and heat it. Surface rust on an uncracked pan is a cleaning job, not the end of the pan. See our <a href=\"/blogs/field-notes/how-to-remove-rust-from-cast-iron\">guide to removing rust from cast iron</a>."}
+    ]},
+    {"type": "html", "html": "<p>Everything we stock for keeping a pan clean is in the <a href=\"/collections/cast-iron-care\">cast iron care collection</a>.</p>"},
+    {"type": "author", "text_html": "<strong>Written by Maya Okafor</strong>, who runs product testing at Ironbark Skillet Co. and cooks on our skillets daily. Care facts come from Lodge's published care guidance and America's Test Kitchen, linked above; the rest is our own kitchen practice.", "reviewed": "December 2026", "note": "Ironbark Skillet Co. is a fictional store used to demonstrate this skill."}
+  ]
+}

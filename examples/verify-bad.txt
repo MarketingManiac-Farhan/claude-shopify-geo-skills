@@ -1,0 +1,9 @@
+NOTE og:description differs from description_tag (a theme choice; check it reads well)
+OK   opening sentence is on the page
+OK   canonical: https://ironbark-skillet.example/blogs/field-notes/can-you-use-soap-on-cast-iron
+FAIL meta description is 'Yes, you can use soap on cast iron: a few drops of ordinary dish soap and warm water will not strip a seasoned pan. Lodg', not the description_tag you set. The theme may be falling back to the summary or body text; check the metafield saved
+FAIL <title> is 'Can You Use Soap on Cast Iron? Yes, and Here Is What Actually Ruins It – Ironbark Skillet Co.' and does not contain the title_tag 'Can You Use Soap on Cast Iron? What Actually Ruins It'
+FAIL escaped widget markup (&lt;details ...) on the page: the body was saved as text
+FAIL widget 'accordion' is missing from the live page
+
+4 check(s) failed.
