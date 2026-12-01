@@ -1,0 +1,31 @@
+{
+  "_about": "One profile per store. Copy this file, fill it in, and keep it with the store's work. geo_lint.py reads the lint settings; the skills read everything. Delete any line you do not need. Keys starting with _ are notes.",
+
+  "store_name": "Your Store",
+  "store_domains": ["yourstore.com", "yourstore.myshopify.com"],
+  "blog_handle": "news",
+  "blog_id": "gid://shopify/Blog/000000000000",
+  "author": "Real person or named team who stands behind the articles",
+  "author_facts": "What the author actually does, in their words. Only facts they confirm.",
+
+  "what_we_sell": "Products, and who they are for, in one or two lines",
+  "hero_products": [
+    {"name": "Product name", "url": "/products/handle", "variant_id": "gid://shopify/ProductVariant/000"}
+  ],
+  "market": "Country, spelling and currency, e.g. United Kingdom, UK spelling, GBP",
+  "voice": "Three words, e.g. plain, practical, warm",
+  "house_vocabulary": ["words the brand really uses"],
+  "standing_promise": "The one guarantee or returns promise, worded exactly as the store states it",
+  "claims_we_never_make": ["e.g. cures, prevents, clinically proven"],
+  "banned_phrases": ["phrases geo_lint.py should fail for this store"],
+
+  "theme": {"ink": "#1f2328", "muted": "#59636e", "line": "#d6dbe1", "soft": "#f5f7f9", "accent": "#1f6f4a", "on_accent": "#ffffff", "radius": "12px"},
+
+  "min_components": 2,
+  "max_components": 4,
+  "require_video": false,
+  "min_product_links": 1,
+  "min_article_links": 2,
+  "min_collection_links": 1,
+  "body_kb_warn": 40
+}

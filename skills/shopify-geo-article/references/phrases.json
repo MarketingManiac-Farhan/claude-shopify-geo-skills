@@ -1,0 +1,14 @@
+{
+  "_about": "Word lists used by geo_lint.py. 'fail' phrases stop the draft. 'warn' phrases are flagged for a person to judge. 'backref' phrases break the self-contained passage rule. Matching is case-insensitive and whole-word; a trailing * matches any ending. Add store-specific phrases in your store profile under banned_phrases, not here.",
+  "fail": {
+    "filler": ["delve*", "dive in", "dive into", "deep dive", "tapestry", "embark*", "unleash*", "unlock the", "elevate your", "navigate the", "it's worth noting", "it is worth noting", "needless to say"],
+    "openers": ["in today's", "in the world of", "when it comes to", "have you ever wondered", "look no further", "it's no secret", "are you tired of"],
+    "conclusions": ["in conclusion", "to sum up", "in summary", "at the end of the day", "the bottom line is"],
+    "vague_attribution": ["studies show", "research shows", "experts say", "experts agree", "science says"]
+  },
+  "warn": {
+    "promotional": ["best-ever", "must-have", "game-chang*", "revolutionary", "unbeatable", "world-class", "second to none", "life-changing", "miracle", "guaranteed results", "you won't believe", "the only * you'll ever need"],
+    "urgency": ["hurry", "act now", "limited time", "don't miss", "while stocks last", "selling out", "before it's too late"]
+  },
+  "backref": ["as mentioned above", "as mentioned earlier", "as we mentioned", "as discussed above", "as discussed earlier", "as we discussed", "as we said", "as noted above", "see above", "in the previous section", "in the section above", "as explained above", "like we said"]
+}
