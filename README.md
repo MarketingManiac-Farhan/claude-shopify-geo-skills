@@ -179,12 +179,10 @@ These need Python 3.8 or newer and nothing else. Tests: `python3 tests/test_scri
 
 ## More from the same set
 
-- [claude-seo-content-skills](https://github.com/MarketingManiac-Farhan/claude-seo-content-skills):
-  monthly SEO content strategy, writing and client reports from Search Console data
-- [claude-authority-stack](https://github.com/MarketingManiac-Farhan/claude-authority-stack):
-  off-page SEO trackers and schema templates
-- [claude-job-kit](https://github.com/MarketingManiac-Farhan/claude-job-kit): job posting triage
-  and an ATS-safe CV checker
+- [claude-design-director](https://github.com/MarketingManiac-Farhan/claude-design-director): website design direction where every choice cites a source, with offline checks for the look of AI-made sites
+- [claude-seo-content-skills](https://github.com/MarketingManiac-Farhan/claude-seo-content-skills): monthly SEO content strategy, writing and client reports from Search Console data
+- [claude-authority-stack](https://github.com/MarketingManiac-Farhan/claude-authority-stack): off-page SEO trackers and schema templates
+- [claude-job-kit](https://github.com/MarketingManiac-Farhan/claude-job-kit): job posting triage and an ATS-safe CV checker
 
 ## Credits
 
