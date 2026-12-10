@@ -217,7 +217,7 @@ def main(argv=None):
         print("ERROR: %s" % e, file=sys.stderr)
         return 1
     for w in warns:
-        print("WARN %s" % w)
+        print("WARN %s" % w, file=sys.stderr)
     for f in fails:
         print("FAIL %s" % f)
     if fails:
