@@ -91,7 +91,7 @@ The linter enforces most of these. A draft that breaks one is rejected.
 - **Never change the handle of a live article** unless the user asks. If they do, change it with a
   redirect.
 - **Keep the body under about 40 KB.**
-- **Make cards with a full border or a tint.** Don't use a coloured stripe down one side.
+- **Make cards with a full border or a tint.** Don't use a coloured stripe down one side, and don't put boxes inside a card: split its rows with hairlines.
 
 ## Rebuilding an existing article
 
