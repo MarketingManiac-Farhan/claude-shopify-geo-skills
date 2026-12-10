@@ -62,20 +62,22 @@ CSS = {
 .geo-jump p{margin:0 0 .55rem;font-weight:700;font-size:.95rem}
 .geo-jump ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:.45rem}
 .geo-jump a{display:inline-block;padding:.4rem .85rem;background:#fff;border:1px solid var(--geo-line);border-radius:999px;font-size:.9rem;text-decoration:none;color:var(--geo-ink)}""",
-    "accordion": """.geo-acc details{border:1px solid var(--geo-line);border-radius:10px;margin:.5rem 0;background:#fff}
-.geo-acc summary{cursor:pointer;padding:.75rem .95rem;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:.75rem;line-height:1.4}
+    "accordion": """.geo-body.geo-acc{padding-top:.2rem;padding-bottom:.2rem}
+.geo-acc details{margin:0;padding:0;border:0;border-radius:0;background:none}
+.geo-acc details+details{border-top:1px solid var(--geo-line)}
+.geo-acc summary{cursor:pointer;padding:.8rem .6rem;margin:0 -.6rem;border:0;border-radius:6px;background:none;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:.75rem;line-height:1.4}
 .geo-acc summary::-webkit-details-marker{display:none}
+.geo .geo-acc summary:focus-visible{outline-offset:-2px}
 .geo-acc summary::after{content:"+";font-weight:700;color:var(--geo-acc)}
 .geo-acc details[open] summary::after{content:"\\2212"}
-.geo-acc details[open] summary{border-bottom:1px solid var(--geo-line)}
-.geo-acc details p{margin:0;padding:.8rem .95rem;line-height:1.6}""",
+.geo-acc details p{margin:0;padding:0 0 .9rem;line-height:1.6}""",
     "tree": """.geo-q{font-weight:600;margin:0 0 .7rem}
 .geo-opts{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 .9rem}
 .geo-opts a{display:inline-block;padding:.55rem .95rem;border:1px solid var(--geo-line);border-radius:999px;text-decoration:none;color:var(--geo-ink);background:var(--geo-soft);font-size:.92rem}
-.geo-br{padding:.8rem .95rem;background:var(--geo-soft);border:1px solid var(--geo-line);border-radius:10px;line-height:1.6;margin:.4rem 0 0}
+.geo-br{padding:.9rem 0 0;border:0;border-top:1px solid var(--geo-line);border-radius:0;background:none;line-height:1.6;margin:.2rem 0 0}
 .geo-br:not(:target){display:none}
 .geo-branches:not(:has(.geo-br:target)) .geo-br:first-child{display:block}
-@supports not selector(:has(*)){.geo-br{display:block}}""",
+@supports not selector(:has(*)){.geo-br:not(:target){display:block}}""",
     "tabs": """.geo-tabs input{position:absolute;opacity:0;width:1px;height:1px}
 .geo-tabs label{display:inline-block;padding:.5rem .95rem;margin:0 .35rem .7rem 0;border:1px solid var(--geo-line);border-radius:999px;cursor:pointer;font-size:.92rem;background:var(--geo-soft)}
 .geo-tabs input:checked+label{background:var(--geo-acc);border-color:var(--geo-acc);color:var(--geo-on);font-weight:600}
@@ -83,13 +85,15 @@ CSS = {
 .geo-panel{display:none;line-height:1.6}
 .geo-panel p{margin:0}""",
     "quiz": """.geo-quiz{counter-reset:geoscore}
-.geo-quiz label{display:flex;gap:.65rem;align-items:flex-start;padding:.6rem .75rem;border:1px solid var(--geo-line);border-radius:10px;margin:0 0 .45rem;cursor:pointer;line-height:1.5}
+.geo-quiz label{display:flex;gap:.65rem;align-items:flex-start;padding:.7rem 0;margin:0;border:0;border-radius:0;background:none;cursor:pointer;line-height:1.5}
+.geo-quiz label+label{border-top:1px solid var(--geo-line)}
 .geo-quiz input{margin-top:.25rem;accent-color:var(--geo-acc);flex:0 0 auto}
 .geo-quiz input:checked{counter-increment:geoscore}
-.geo-score{font-weight:700;margin:1rem 0 .5rem}
+.geo-score{font-weight:700;margin:.4rem 0 .5rem;padding-top:.9rem;border-top:1px solid var(--geo-line)}
 .geo-out::after{content:counter(geoscore)}
 .geo-bands{margin:0;padding:0;list-style:none}
-.geo-bands li{padding:.6rem .8rem;background:var(--geo-soft);border-radius:8px;margin:0 0 .4rem;line-height:1.55}
+.geo-bands li{padding:.55rem 0;margin:0;border:0;border-radius:0;background:none;line-height:1.55}
+.geo-bands li+li{border-top:1px solid var(--geo-line)}
 .geo-reset{margin-top:.6rem;padding:.45rem .9rem;border:1px solid var(--geo-line);background:#fff;border-radius:999px;cursor:pointer;font-size:.86rem;color:var(--geo-mut)}""",
     "compare": """.geo-tablewrap{overflow:auto;border:1px solid var(--geo-line);border-radius:var(--geo-r)}
 .geo-table{border-collapse:collapse;width:100%;min-width:520px;font-size:.94rem}
@@ -250,6 +254,7 @@ def r_tree(b, where, ids):
         opts.append('<a href="#%s">%s</a>' % (bid, field(it, "label", where=where)))
         panes.append('<div class="geo-br" id="%s"><strong>%s.</strong> %s</div>' % (
             bid, field(it, "label", where=where), field(it, "answer", where=where)))
+    rules.append('#%s:not(:has(.geo-br:target)) .geo-opts a:first-child' % base)
     ids.css.append(",".join(rules) + "{background:var(--geo-acc);color:var(--geo-on);"
                    "border-color:var(--geo-acc)}")
     return ('<div class="geo geo-card" data-geo="tree" id="%s">\n<p class="geo-head">%s</p>\n'
