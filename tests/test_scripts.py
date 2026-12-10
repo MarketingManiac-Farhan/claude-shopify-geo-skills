@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Tests for the scripts in this repo. Run: python3 tests/test_scripts.py"""
 import filecmp
+import io
 import json
 import os
 import subprocess
@@ -202,6 +203,22 @@ def test_widgets_all_types_render_and_lint_clean_structure():
     assert "radio inputs hidden" not in msgs(r, "WARN")
 
 
+def test_widgets_inner_parts_are_not_boxed_inside_cards():
+    # A bordered, rounded box inside a bordered card reads as a templated, AI-made layout.
+    # Inside a card, accordion rows and tree answers are divided by hairlines only.
+    import re
+    for key, sel in (("accordion", ".geo-acc details{"), ("tree", ".geo-br{"),
+                     ("quiz", ".geo-quiz label{"), ("quiz", ".geo-bands li{")):
+        css = widgets.CSS[key]
+        rule = css[css.index(sel):css.index("}", css.index(sel))]
+        # Resets (border:0, radius 0, background none) are allowed and needed against theme styles.
+        assert not re.search(r"background:(?!none|transparent)", rule), rule
+        assert not re.search(r"border-radius:(?!0)", rule), rule
+        assert not re.search(r"(?<![-\w])border:\s*(?!0)", rule), rule
+    assert "details+details{border-top" in widgets.CSS["accordion"]
+    assert "@supports not selector(:has(*)){.geo-br:not(:target){display:block}}" in widgets.CSS["tree"]
+
+
 def test_widgets_escape_text_but_allow_html_fields():
     html, _ = widgets.render(spec({"type": "accordion", "title": "<b>T</b>", "items": [
         {"q": "a<b", "a": "x"}, {"q": "c", "a_html": "<a href=\"/x\">y</a>"}]}))
@@ -312,6 +329,10 @@ def test_style_picker():
 def test_schema_build():
     code, out = run(SCH, "--post", os.path.join(EX, "post.json"), "--body", os.path.join(EX, "body.html"))
     assert code == 0 and "BreadcrumbList" in out and '"@type": "FAQPage"' not in out and '"@graph"' in out, out
+    p = subprocess.run([sys.executable, SCH, "--post", os.path.join(EX, "post.json"), "--body", os.path.join(EX, "body.html")],
+                       stdout=subprocess.PIPE, stderr=subprocess.PIPE, universal_newlines=True)
+    assert p.stdout == io.open(os.path.join(EX, "schema.html"), encoding="utf-8").read(), "schema.html is stale"
+    assert "WARN" in p.stderr and "WARN" not in p.stdout
     sys.path.insert(0, E)
     import schema_build
     body = open(os.path.join(EX, "body.html"), encoding="utf-8").read()
