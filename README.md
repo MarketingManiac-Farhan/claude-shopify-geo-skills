@@ -97,7 +97,7 @@ the theme's font and takes its colours from the spec:
 | Widget | What it is |
 |---|---|
 | accordion | `<details>` |
-| decision tree | `:target`, with the first branch shown by default |
+| decision tree | `:target`, with the first branch shown and its option highlighted by default |
 | tabs | radio inputs, still keyboard-focusable |
 | self-scoring quiz | a CSS counter, with every verdict printed as text |
 | comparison table | a `<table>` with a caption and checkable cells |
@@ -109,7 +109,7 @@ the theme's font and takes its colours from the spec:
 | Quick answers | 4 to 6 short question-and-answer pairs |
 | author block | a real name and the date it was last reviewed |
 
-The look uses a full border and a soft tint, never a coloured stripe down one side of a card.
+The outer card uses a full border and a soft tint, rows inside it are split by hairlines, and there is never a coloured stripe down one side.
 `widgets.py --list` shows every field.
 
 ## Install
