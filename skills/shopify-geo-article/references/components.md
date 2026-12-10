@@ -11,7 +11,7 @@ the spec's `theme`.
 | Reader problem | Widget | Notes |
 |---|---|---|
 | "Which of these is me?", objections, long tails of small questions | `accordion` (`<details>`) | The workhorse. Native, keyboard-accessible, works with CSS off. Use it most. |
-| "Which option fits my situation?" with 2 to 5 distinct paths | `tree` (`:target` decision tree) | Each branch is a real anchor, so branches can be linked and shared. The first branch shows by default, so the box is never empty. |
+| "Which option fits my situation?" with 2 to 5 distinct paths | `tree` (`:target` decision tree) | Each branch is a real anchor, so branches can be linked and shared. The first branch shows by default with its option highlighted, so the reader always sees one answer. |
 | Parallel options of the same kind (beginner, regular, expert) | `tabs` (radio inputs) | No URL change. Inputs stay focusable. |
 | "Am I a case of X?" self-check | `quiz` (CSS counter) | Prints a live score with no JavaScript. Every band's verdict is listed as static text under the score, so each verdict is crawlable and quotable. Five statements or fewer. |
 | "X vs Y" | `compare` (table) | The most-lifted block for comparison questions. Every cell must be a real, checkable specific: never "good", "better" or "best". |
@@ -97,5 +97,8 @@ for a long time.
 - **Borders and colour:** widgets use a full 1px border and a soft tint. Don't add a thick
   coloured stripe down one side or across the top of a card. It's the most recognisable template
   look, and `geo_lint.py` warns on it.
+- **One level of box:** a card holds plain rows, not more boxes. Accordion rows, tree answers and quiz rows
+  inside a card are split by a hairline, with no border, radius or tint of their own. A boxed
+  element inside a boxed card is another recognisable template look.
 - **Theme:** set `theme` in the spec from the store's real colours: `ink`, `muted`, `line`,
   `soft`, `accent`, `on_accent` and `radius`. Fonts are inherited from the theme.
